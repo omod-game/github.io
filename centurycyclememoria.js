@@ -62,25 +62,29 @@ document.addEventListener("DOMContentLoaded", () => {
         { text: "未来と一緒に学校を見て回る", next: "library_intro", affection: { miku: 1 } },
         { text: "一人で校内を歩いてみたい", next: "self_walk" }
       ]
-    },
+    }],
   
     // === 未来ルート導入 ===
-    { id: "library_intro", text: "未来に連れられて、静かな図書室へと足を踏み入れる。", bg: "bg_library_inside.jpg" },
-    { text: "本の匂いと、窓から差す夕陽の柔らかな光。時間が止まったような空気だった。", bg: "bg_library_inside.jpg" },
-    { speaker: "桜井 未来", text: "ここには、よく静がいるんだよ。", bg: "bg_library_inside.jpg", char: "char_miku_smile.png" },
-    { speaker: "桜井 未来", text: "本に夢中になってて、声をかけても気づかないことがあるくらい", bg: "bg_library_inside.jpg", char: "char_miku_smile.png" },
-    { text: "未来が静かに笑う。その声音が妙に懐かしく感じた。", bg: "bg_library_inside.jpg" },
-    { text: "……静かに本をめくる姿が、容易に想像できた。", bg: "bg_library_inside.jpg" },
-    { text: "その時、窓の外に見えた桜の影が一瞬、過去の光景と重なった気がした。", bg: "bg_library_inside.jpg", overlay: true },
+    library_intro: [
+      {text: "未来に連れられて、静かな図書室へと足を踏み入れる。", bg: "bg_library_inside.jpg" },
+      { text: "本の匂いと、窓から差す夕陽の柔らかな光。時間が止まったような空気だった。", bg: "bg_library_inside.jpg" },
+      { speaker: "桜井 未来", text: "ここには、よく静がいるんだよ。", bg: "bg_library_inside.jpg", char: "char_miku_smile.png" },
+      { speaker: "桜井 未来", text: "本に夢中になってて、声をかけても気づかないことがあるくらい", bg: "bg_library_inside.jpg", char: "char_miku_smile.png" },
+      { text: "未来が静かに笑う。その声音が妙に懐かしく感じた。", bg: "bg_library_inside.jpg" },
+      { text: "……静かに本をめくる姿が、容易に想像できた。", bg: "bg_library_inside.jpg" },
+      { text: "その時、窓の外に見えた桜の影が一瞬、過去の光景と重なった気がした。", bg: "bg_library_inside.jpg", overlay: true }
+      ],
   
     // === 一人行動ルート（静初登場） ===
-    { id: "self_walk", text: "一人で校内を歩いてみることにした。", bg: "bg_school_corridor_noon.jpg" },
-    { text: "静かな廊下を歩いていると、ふと開いたドアの奥で、本を読んでいる少女の姿が目に入る。", bg: "bg_library_inside.jpg" },
-    { text: "──おそらく、未来が言っていた『静』だろう。", bg: "bg_library_inside.jpg" },
-    { speaker: "？？？", text: "……あ、えっと……転校生……？", bg: "bg_library_inside.jpg", char: "char_shizuka_shy.png" },
-    { text: "彼女は本を抱え、少しだけ微笑んだ。", bg: "bg_library_inside.jpg" },
-    { speaker: "白石 静", text: "この場所、落ち着くでしょ。……昔から、好きなの。", bg: "bg_library_inside.jpg", char: "char_shizuka_smile.png" },
-    { text: "『昔から』──その言葉に小さく違和感を覚えた。", bg: "bg_library_inside.jpg", overlay: true },
+    self_walk: [
+      { text: "一人で校内を歩いてみることにした。", bg: "bg_school_corridor_noon.jpg" },
+      { text: "静かな廊下を歩いていると、ふと開いたドアの奥で、本を読んでいる少女の姿が目に入る。", bg: "bg_library_inside.jpg" },
+      { text: "──おそらく、未来が言っていた『静』だろう。", bg: "bg_library_inside.jpg" },
+      { speaker: "？？？", text: "……あ、えっと……転校生……？", bg: "bg_library_inside.jpg", char: "char_shizuka_shy.png" },
+      { text: "彼女は本を抱え、少しだけ微笑んだ。", bg: "bg_library_inside.jpg" },
+      { speaker: "白石 静", text: "この場所、落ち着くでしょ。……昔から、好きなの。", bg: "bg_library_inside.jpg", char: "char_shizuka_smile.png" },
+      { text: "『昔から』──その言葉に小さく違和感を覚えた。", bg: "bg_library_inside.jpg", overlay: true }
+      ],
   
     // === 生徒会室紹介（玲奈登場） ===
     { text: "図書室を後にし、やがて生徒会室の前に立つ。", bg: "bg_council_door.jpg" },
@@ -121,25 +125,31 @@ document.addEventListener("DOMContentLoaded", () => {
     },
   
     // === 分岐：未来 ===
-    { id: "miku_root", text: "校門を出ると、未来が少し照れたようにこちらを見た。", bg: "bg_school_gate_evening.jpg", char: "char_miku_smile.png" },
-    { speaker: "桜井 未来", text: "ねえ……一緒に帰ってもいい？", bg: "bg_school_gate_evening.jpg", char: "char_miku_blush.png" },
-    { text: "不思議と自然に『うん』と答えていた。", bg: "bg_street_evening.jpg" },
-    { text: "並んで歩く道は、さっきよりもずっと近く感じられた。", bg: "bg_street_evening.jpg", overlay: true },
+    miku_root: [
+      { text: "校門を出ると、未来が少し照れたようにこちらを見た。", bg: "bg_school_gate_evening.jpg", char: "char_miku_smile.png" },
+      { speaker: "桜井 未来", text: "ねえ……一緒に帰ってもいい？", bg: "bg_school_gate_evening.jpg", char: "char_miku_blush.png" },
+      { text: "不思議と自然に『うん』と答えていた。", bg: "bg_street_evening.jpg" },
+      { text: "並んで歩く道は、さっきよりもずっと近く感じられた。", bg: "bg_street_evening.jpg", overlay: true }
+     ],
   
     // === 分岐：静 ===
-    { id: "shizuka_root", text: "未来と別れ、図書室に足を運んだ。", bg: "bg_library_inside_evening.jpg" },
+    shizuka_root: [
+    { text: "未来と別れ、図書室に足を運んだ。", bg: "bg_library_inside_evening.jpg" },
     { text: "夕陽に照らされる窓辺で、一人の少女が静かに本を読んでいた。", bg: "bg_library_inside_evening.jpg" },
     { speaker: "白石 静", text: "……転校生？", bg: "bg_library_inside_evening.jpg", char: "char_shizuka_shy.png" },
     { text: "本を閉じ、はにかむように微笑む彼女の姿に、不思議と落ち着きを感じた。", bg: "bg_library_inside_evening.jpg" },
-    { text: "その微笑みに、どこか既視感があった。", bg: "bg_library_inside_evening.jpg", overlay: true },
+    { text: "その微笑みに、どこか既視感があった。", bg: "bg_library_inside_evening.jpg", overlay: true }
+     ],
   
     // === 分岐：玲奈 ===
-    { id: "rena_root", text: "生徒会室の扉をノックすると、中から凛とした声が返ってきた。", bg: "bg_council_inside_evening.jpg" },
-    { speaker: "白石 玲奈", text: "入っていいわよ。……転校生ね？", bg: "bg_council_inside_evening.jpg", char: "char_rena_cool.png" },
-    { text: "整然と並ぶ書類と、机に座る少女の姿。", bg: "bg_council_inside_evening.jpg" },
-    { speaker: "白石 玲奈", text: "私は生徒会長の白石玲奈。困ったことがあれば言いなさい。ただし、甘えは許さないわよ。", bg: "bg_council_inside_evening.jpg", char: "char_rena_serious.png" },
-    { text: "その真っ直ぐな瞳に、思わず背筋が伸びる。", bg: "bg_council_inside_evening.jpg" },
-    { text: "彼女の声にも……どこか懐かしさを感じた。", bg: "bg_council_inside_evening.jpg", overlay: true },
+    rena_root: [
+      { text: "生徒会室の扉をノックすると、中から凛とした声が返ってきた。", bg: "bg_council_inside_evening.jpg" },
+      { speaker: "白石 玲奈", text: "入っていいわよ。……転校生ね？", bg: "bg_council_inside_evening.jpg", char: "char_rena_cool.png" },
+      { text: "整然と並ぶ書類と、机に座る少女の姿。", bg: "bg_council_inside_evening.jpg" },
+      { speaker: "白石 玲奈", text: "私は生徒会長の白石玲奈。困ったことがあれば言いなさい。ただし、甘えは許さないわよ。", bg: "bg_council_inside_evening.jpg", char: "char_rena_serious.png" },
+      { text: "その真っ直ぐな瞳に、思わず背筋が伸びる。", bg: "bg_council_inside_evening.jpg" },
+      { text: "彼女の声にも……どこか懐かしさを感じた。", bg: "bg_council_inside_evening.jpg", overlay: true }
+       ],
   
     // === 共通エピローグ（序章終わり） ===
     { text: "夕暮れの鐘が、校舎に静かに響いた。", bg: "bg_school_corridor_evening.jpg" },
