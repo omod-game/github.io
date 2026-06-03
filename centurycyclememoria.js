@@ -131,7 +131,7 @@ document.addEventListener("DOMContentLoaded", () => {
       { text: "校門を出ると、未来が少し照れたようにこちらを見た。", bg: "bg_school_gate_evening.jpg", char: "char_miku_smile.png" },
       { speaker: "桜井 未来", text: "ねえ……一緒に帰ってもいい？", bg: "bg_school_gate_evening.jpg", char: "char_miku_blush.png" },
       { text: "不思議と自然に『うん』と答えていた。", bg: "bg_street_evening.jpg" },
-      { text: "並んで歩く道は、さっきよりもずっと近く感じられた。", bg: "bg_street_evening.jpg", overlay: true }
+      { text: "並んで歩く道は、さっきよりもずっと近く感じられた。", bg: "bg_street_evening.jpg", overlay: true, goto:"solo_root" }
      ],
   
     // === 分岐：静 ===
@@ -140,7 +140,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { text: "夕陽に照らされる窓辺で、一人の少女が静かに本を読んでいた。", bg: "bg_library_inside_evening.jpg" },
     { speaker: "白石 静", text: "……転校生？", bg: "bg_library_inside_evening.jpg", char: "char_shizuka_shy.png" },
     { text: "本を閉じ、はにかむように微笑む彼女の姿に、不思議と落ち着きを感じた。", bg: "bg_library_inside_evening.jpg" },
-    { text: "その微笑みに、どこか既視感があった。", bg: "bg_library_inside_evening.jpg", overlay: true }
+    { text: "その微笑みに、どこか既視感があった。", bg: "bg_library_inside_evening.jpg", overlay: true, goto:"solo_root" }
      ],
   
     // === 分岐：玲奈 ===
@@ -150,15 +150,16 @@ document.addEventListener("DOMContentLoaded", () => {
       { text: "整然と並ぶ書類と、机に座る少女の姿。", bg: "bg_council_inside_evening.jpg" },
       { speaker: "白石 玲奈", text: "私は生徒会長の白石玲奈。困ったことがあれば言いなさい。ただし、甘えは許さないわよ。", bg: "bg_council_inside_evening.jpg", char: "char_rena_serious.png" },
       { text: "その真っ直ぐな瞳に、思わず背筋が伸びる。", bg: "bg_council_inside_evening.jpg" },
-      { text: "彼女の声にも……どこか懐かしさを感じた。", bg: "bg_council_inside_evening.jpg", overlay: true }
+      { text: "彼女の声にも……どこか懐かしさを感じた。", bg: "bg_council_inside_evening.jpg", overlay: true, goto:"solo_root" }
        ],
   
     // === 共通エピローグ（序章終わり） ===
-    { text: "夕暮れの鐘が、校舎に静かに響いた。", bg: "bg_school_corridor_evening.jpg" },
-    { text: "その音は、始まりを告げる鐘──それとも、終わりを繰り返す鐘なのか。", bg: "bg_school_corridor_evening.jpg", overlay: true },
-    { text: "胸の奥で、答えの見えないざわめきが鳴り止まなかった。", bg: "bg_school_corridor_evening.jpg" },
-    { text: "──それが、『輪廻の鐘』の第一音だった。", bg: "bg_black.jpg", overlay: true }
-  ];
+    solo_root: [
+      { text: "夕暮れの鐘が、校舎に静かに響いた。", bg: "bg_school_corridor_evening.jpg" },
+      { text: "その音は、始まりを告げる鐘──それとも、終わりを繰り返す鐘なのか。", bg: "bg_school_corridor_evening.jpg", overlay: true },
+      { text: "胸の奥で、答えの見えないざわめきが鳴り止まなかった。", bg: "bg_school_corridor_evening.jpg" },
+      { text: "──それが、『輪廻の鐘』の第一音だった。", bg: "bg_black.jpg", overlay: true }
+  };
 
 
   // --- helper: playBGM（無ければ無処理） ---
