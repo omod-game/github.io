@@ -32,7 +32,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const logHistory = [];
 
   // --- シナリオ（元のものをそのまま入れてください） ---
-  const scenario = [
+  const scenario = {
+    Start: [
     // === 序章・プロローグ ===
     { text: "──闇の中、ただひとつの光が浮かんでいた。", bg: "bg_black.jpg" },
     { text: "月明かりに照らされ、桜の花びらが静かに舞う。", bg: "bg_night_sakura.jpg" },
@@ -72,7 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
       { speaker: "桜井 未来", text: "本に夢中になってて、声をかけても気づかないことがあるくらい", bg: "bg_library_inside.jpg", char: "char_miku_smile.png" },
       { text: "未来が静かに笑う。その声音が妙に懐かしく感じた。", bg: "bg_library_inside.jpg" },
       { text: "……静かに本をめくる姿が、容易に想像できた。", bg: "bg_library_inside.jpg" },
-      { text: "その時、窓の外に見えた桜の影が一瞬、過去の光景と重なった気がした。", bg: "bg_library_inside.jpg", overlay: true }
+      { text: "その時、窓の外に見えた桜の影が一瞬、過去の光景と重なった気がした。", bg: "bg_library_inside.jpg", overlay: true , goto:"library_First" }
       ],
   
     // === 一人行動ルート（静初登場） ===
@@ -83,10 +84,11 @@ document.addEventListener("DOMContentLoaded", () => {
       { speaker: "？？？", text: "……あ、えっと……転校生……？", bg: "bg_library_inside.jpg", char: "char_shizuka_shy.png" },
       { text: "彼女は本を抱え、少しだけ微笑んだ。", bg: "bg_library_inside.jpg" },
       { speaker: "白石 静", text: "この場所、落ち着くでしょ。……昔から、好きなの。", bg: "bg_library_inside.jpg", char: "char_shizuka_smile.png" },
-      { text: "『昔から』──その言葉に小さく違和感を覚えた。", bg: "bg_library_inside.jpg", overlay: true }
+      { text: "『昔から』──その言葉に小さく違和感を覚えた。", bg: "bg_library_inside.jpg", overlay: true , goto:"library_First" }
       ],
   
     // === 生徒会室紹介（玲奈登場） ===
+    library_First:[
     { text: "図書室を後にし、やがて生徒会室の前に立つ。", bg: "bg_council_door.jpg" },
     { speaker: "桜井 未来", text: "ここは玲奈がよくいるところ。生徒会長なんだ。", bg: "bg_council_door.jpg", char: "char_miku_smile.png" },
     { text: "扉の奥からは、誰かが書類をめくる音がかすかに聞こえた。", bg: "bg_council_door.jpg" },
@@ -122,7 +124,7 @@ document.addEventListener("DOMContentLoaded", () => {
         { text: "生徒会室に寄る", next: "rena_root", bg: "bg_council_inside_evening.jpg", affection: { rena: 1 } },
         { text: "一人で帰る", next: "solo_root", bg: "bg_street_evening.jpg" }
       ]
-    },
+    }],
   
     // === 分岐：未来 ===
     miku_root: [
